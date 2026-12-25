@@ -1,0 +1,18 @@
+# 你好，我是 Grace 👋
+
+**中文** · [English](https://github.com/heygracebuilds/heygracebuilds/blob/main/README.en.md)
+
+我喜欢观察品牌如何讲故事，也喜欢用纸笔记录生活。最近，我开始和 AI 一起做小工具，把手帐里那些「要是有这个就好了」的念头，一个个做出来。
+
+🌷 [个人网站](https://heygracebuilds.github.io/) · [关于我](https://heygracebuilds.github.io/#about)
+
+## ⭐ 精选作品
+
+- 📚 **摆个架子 · Shelf It**（开发中）— 把微信读书里的书摆到 Mac 桌面上。把想重读的书放在第一排，看到熟悉的封面，点一下就能接着读。
+- 🌐 **[HeyGrace](https://heygracebuilds.github.io/)** — 一本可以在浏览器里翻阅的个人手帐。用时间轴回看家的变化，也用照片和文字记下日常。[查看网站源码 ↗](https://github.com/heygracebuilds/heygracebuilds.github.io)
+
+## ✍️ 手帐选页
+
+- [手帐与记录](https://heygracebuilds.github.io/#journals) · 纸笔、阅读和生活里值得留住的小事。
+- [工作与商业](https://heygracebuilds.github.io/#work) · 我对品牌、营销和创意落地的观察。
+- [家的进行时](https://heygracebuilds.github.io/#home-life) · 从装修到入住，慢慢把家变成喜欢的样子。
