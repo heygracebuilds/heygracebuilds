@@ -12,13 +12,13 @@
 
 我做它，是因为发现自己拥有很多书，却很少有机会和它们见面。把喜欢的书摆在每天能看见的地方，偶然瞥到熟悉的封面，翻开再读几页。希望这个小小的书架，能让阅读更自然地发生在生活里。
 
-**即将展示** · macOS 桌面版和 Windows 桌面版。
+**[下载 macOS 桌面版](https://github.com/heygracebuilds/shelf-it/releases/tag/v0.4.1)** · Windows 桌面版即将推出。
 
 如果今天没读，也没关系。至少你的书架很好看。
 
 ## 🌐 个人网站
 
-**[HeyGrace](https://heygracebuilds.github.io/)** — 一本可以在浏览器里翻阅的个人手帐。用时间轴回看家的变化，也用照片和文字记下日常。[查看网站源码 ↗](https://github.com/heygracebuilds/heygracebuilds.github.io)
+**[HeyGrace](https://heygracebuilds.github.io/)** — 一本可以在浏览器里翻阅的个人手帐。用时间轴回看家的变化，也用照片和文字记下日常。
 
 ## ✍️ 手帐选页
 
