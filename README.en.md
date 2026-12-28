@@ -8,12 +8,11 @@ I love seeing how brands tell stories, and I keep a paper journal of my own. Lat
 
 ## 📚 Shelf It · 摆个架子
 
-**Bring your books back into sight.** A WeRead shelf for your Mac desktop.
+**Bring your books back into sight.** A digital bookshelf for WeRead.
 
 I made it because I had plenty of books and rarely saw them. I wanted to catch a glimpse of a familiar cover during the day and open it again for a few pages. A small shelf can make reading feel like part of everyday life.
 
-- **Free** · Sync your WeRead library, display covers or spines, and bookmark books to revisit.
-- **Pro** · Build themed shelves, customize layouts and decor, track your reading calendar, and export a poster of your year in books.
+**Coming soon** · A first look at Shelf It for macOS and Windows.
 
 And if you didn’t read today, that’s okay. Your shelf still looks good.
 
